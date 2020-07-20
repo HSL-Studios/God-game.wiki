@@ -1,6 +1,6 @@
 https://docs.google.com/document/d/1hCoS8RZpdd5488psm8xCu6jXhNdCHuJq00LZzeMzXDI/edit?usp=sharing
 
-Design Goals
+# Design Goals
 
 The broad-level concept and player experience goals.
 
