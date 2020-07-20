@@ -8,7 +8,7 @@ The broad-level concept and player experience goals.
 
 -   "God" players:
 
--   Should have meaningful interactions with the field of play and feel like their actions have an effect.
+--   Should have meaningful interactions with the field of play and feel like their actions have an effect.
 
 -   Experience tension between themselves and the other team's "God" player and be in constant competition with them.
 
