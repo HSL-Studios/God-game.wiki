@@ -16,7 +16,7 @@ The broad-level concept and player experience goals.
   
   
 
-Programming Requirements
+# Programming Requirements
 
 The most basic systems that need to be up and running.  
 
@@ -31,7 +31,7 @@ The most basic systems that need to be up and running.
 * Switching guns
 * Win condition handling (i.e. first team to 50 kills)  
 
-Art Requirements
+# Art Requirements
 
 The basic graphical demands to get this game up and running.  
 
