@@ -1,1 +1,1 @@
-Welcome to the God-game wiki!
+This Wiki will house all of our production docs and reference materials.
